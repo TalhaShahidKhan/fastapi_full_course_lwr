@@ -1,0 +1,50 @@
+1. pip install fastapi
+2. pip install uvicorn
+3. pip install sqlalchemy
+4. pip install psycopg2-binary
+5. pip install asyncpg
+6. pip install greenlet
+7. pip install alembic
+==================================
+
+
+Initialize Alembic
+- alembic init alembic
+- Alembic Migration Structure
+
+==================================
+
+alembic revision --autogenerate -m "create students table"
+
+==================================
+
+alembic history
+alembic current
+alembic upgrade head
+
+==================================
+1. alembic revision --autogenerate -m "create students table"
+2. alembic history
+3. alembic upgrade head
+==================================
+
+1 Students Table Create
+
+3 City Col Add to Students Table
+4 Email Col Remove to Students Table
+==================================
+
+Step 1 Students Table Create
+Step 2 Age Col Add to Students Table
+Step 3 City Col Add to Students Table
+Step 4 Email Col Remove to Students Table
+
+alembic downgrade -1
+alembic downgrade -2
+alembic downgrade -3
+alembic downgrade -4
+
+alembic upgrade +1
+alembic upgrade +2
+alembic upgrade +3
+alembic upgrade +4
